@@ -1,0 +1,984 @@
+annotations:
+- border_color: '#00000000'
+  border_style: ''
+  color: '#0050B4FF'
+  rotation: 0
+  text_bold: true
+  text_content: core  Lo0 10.0.0.1 (PIM RP)
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -60
+  y1: -312
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#0050B4FF'
+  rotation: 0
+  text_bold: true
+  text_content: ms-mr  Lo0 10.0.0.2 (MS/MR)
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 300
+  y1: -312
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'core (CSR1000v)
+
+    Gi1 10.1.0.0/31 > ms-mr
+
+    Gi2 10.1.0.2/31 > leaf-1
+
+    Gi3 10.1.0.4/31 > leaf-2
+
+    Gi4 10.1.0.6/31 > leaf-3'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -560
+  y1: -320
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#0050B4FF'
+  rotation: 0
+  text_bold: true
+  text_content: 'leaf-1 Lo0 10.0.0.11
+
+    Gi1/0/1 10.1.0.3/31'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -560
+  y1: -60
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#0050B4FF'
+  rotation: 0
+  text_bold: true
+  text_content: 'leaf-2 Lo0 10.0.0.12
+
+    Gi1/0/1 10.1.0.5/31'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -110
+  y1: -60
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#0050B4FF'
+  rotation: 0
+  text_bold: true
+  text_content: 'leaf-3 Lo0 10.0.0.13
+
+    Gi1/0/1 10.1.0.7/31'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 340
+  y1: -60
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'ep-1 192.168.100.10/24
+
+    leaf-1 Gi1/0/2 VLAN 100'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -560
+  y1: 280
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'ep-2 192.168.100.20/24
+
+    leaf-2 Gi1/0/2 VLAN 100'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -200
+  y1: 280
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'ep-4 192.168.200.40/24
+
+    leaf-2 Gi1/0/3 VLAN 200'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 20
+  y1: 280
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'ep-3 192.168.200.30/24
+
+    leaf-3 Gi1/0/3 VLAN 200'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 340
+  y1: 280
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#B03000FF'
+  rotation: 0
+  text_bold: true
+  text_content: 'Every leaf: Gi1/0/2 = VLAN 100, Gi1/0/3 = VLAN 200 (re-cable any client to any leaf: same IP, same gateway)'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -560
+  y1: 40
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#1B7A35FF'
+  rotation: 0
+  text_bold: true
+  text_content: 'OVERLAY  VRF CORP = L3 VNI 4099 | VLAN 100 = L2 VNI 8100 | VLAN 200 = L2 VNI 8200 - both VLANs stretched to ALL leaves
+
+    Anycast gateway for BOTH subnets on every leaf: 192.168.100.1 / 0000.0c9f.0100 and 192.168.200.1 / 0000.0c9f.0200
+
+    Control plane LISP (MS/MR 10.0.0.2, key lisp-key)  Data plane VXLAN  BUM via underlay multicast 239.1.1.100 / 239.1.1.200'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -560
+  y1: 350
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: true
+  text_content: 'Underlay: OSPF 1 area 0, PIM-SM RP 10.0.0.1, jumbo MTU   [UNDERLAY only - build the overlay from the lab guide PDF]'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -560
+  y1: 420
+  z_index: 1
+smart_annotations: []
+nodes:
+- boot_disk_size: null
+  configuration:
+  - name: iosxe_config.txt
+    content: |
+      hostname core
+      no ip domain lookup
+      ip multicast-routing distributed
+      ip pim rp-address 10.0.0.1
+      interface Loopback0
+       ip address 10.0.0.1 255.255.255.255
+       ip pim sparse-mode
+       ip ospf 1 area 0
+      router ospf 1
+       router-id 10.0.0.1
+      interface GigabitEthernet1
+       description to ms-mr Gi1
+       mtu 9000
+       ip address 10.1.0.0 255.255.255.254
+       ip pim sparse-mode
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf 1 area 0
+       no shutdown
+      interface GigabitEthernet2
+       description to leaf-1 Gi1/0/1
+       mtu 9000
+       ip address 10.1.0.2 255.255.255.254
+       ip pim sparse-mode
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf 1 area 0
+       no shutdown
+      interface GigabitEthernet3
+       description to leaf-2 Gi1/0/1
+       mtu 9000
+       ip address 10.1.0.4 255.255.255.254
+       ip pim sparse-mode
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf 1 area 0
+       no shutdown
+      interface GigabitEthernet4
+       description to leaf-3 Gi1/0/1
+       mtu 9000
+       ip address 10.1.0.6 255.255.255.254
+       ip pim sparse-mode
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf 1 area 0
+       no shutdown
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n0
+  image_definition: null
+  label: core
+  node_definition: csr1000v
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 0
+  y: -250
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: GigabitEthernet1
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: GigabitEthernet2
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: GigabitEthernet3
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: GigabitEthernet4
+    mac_address: null
+    type: physical
+    slot: 3
+- boot_disk_size: null
+  configuration:
+  - name: iosxe_config.txt
+    content: |
+      hostname ms-mr
+      no ip domain lookup
+      ip multicast-routing distributed
+      ip pim rp-address 10.0.0.1
+      interface Loopback0
+       ip address 10.0.0.2 255.255.255.255
+       ip pim sparse-mode
+       ip ospf 1 area 0
+      router ospf 1
+       router-id 10.0.0.2
+      interface GigabitEthernet1
+       description to core Gi1
+       mtu 9000
+       ip address 10.1.0.1 255.255.255.254
+       ip pim sparse-mode
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf 1 area 0
+       no shutdown
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n1
+  image_definition: null
+  label: ms-mr
+  node_definition: csr1000v
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 350
+  y: -250
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: GigabitEthernet1
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: GigabitEthernet2
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: GigabitEthernet3
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: GigabitEthernet4
+    mac_address: null
+    type: physical
+    slot: 3
+- boot_disk_size: null
+  configuration:
+  - name: iosxe_config.txt
+    content: |
+      hostname leaf-1
+      no ip domain lookup
+      ip routing
+      system mtu 9100
+      ip multicast-routing
+      ip pim rp-address 10.0.0.1
+      interface Loopback0
+       ip address 10.0.0.11 255.255.255.255
+       ip pim sparse-mode
+       ip ospf 1 area 0
+      router ospf 1
+       router-id 10.0.0.11
+      spanning-tree mode rapid-pvst
+      vlan 100
+       name USERS-100
+      vlan 200
+       name USERS-200
+      interface GigabitEthernet1/0/1
+       description underlay to core
+       no switchport
+       ip address 10.1.0.3 255.255.255.254
+       ip pim sparse-mode
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf 1 area 0
+       no shutdown
+      interface GigabitEthernet1/0/2
+       description access VLAN 100 (client port)
+       switchport mode access
+       switchport access vlan 100
+       spanning-tree portfast
+       no shutdown
+      interface GigabitEthernet1/0/3
+       description access VLAN 200 (client port)
+       switchport mode access
+       switchport access vlan 200
+       spanning-tree portfast
+       no shutdown
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n2
+  image_definition: null
+  label: leaf-1
+  node_definition: cat9000v-uadp
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: -450
+  y: 0
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: GigabitEthernet0/0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: GigabitEthernet1/0/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: GigabitEthernet1/0/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: GigabitEthernet1/0/3
+    mac_address: null
+    type: physical
+    slot: 3
+  - id: i5
+    label: GigabitEthernet1/0/4
+    mac_address: null
+    type: physical
+    slot: 4
+  - id: i6
+    label: GigabitEthernet1/0/5
+    mac_address: null
+    type: physical
+    slot: 5
+  - id: i7
+    label: GigabitEthernet1/0/6
+    mac_address: null
+    type: physical
+    slot: 6
+  - id: i8
+    label: GigabitEthernet1/0/7
+    mac_address: null
+    type: physical
+    slot: 7
+  - id: i9
+    label: GigabitEthernet1/0/8
+    mac_address: null
+    type: physical
+    slot: 8
+- boot_disk_size: null
+  configuration:
+  - name: iosxe_config.txt
+    content: |
+      hostname leaf-2
+      no ip domain lookup
+      ip routing
+      system mtu 9100
+      ip multicast-routing
+      ip pim rp-address 10.0.0.1
+      interface Loopback0
+       ip address 10.0.0.12 255.255.255.255
+       ip pim sparse-mode
+       ip ospf 1 area 0
+      router ospf 1
+       router-id 10.0.0.12
+      spanning-tree mode rapid-pvst
+      vlan 100
+       name USERS-100
+      vlan 200
+       name USERS-200
+      interface GigabitEthernet1/0/1
+       description underlay to core
+       no switchport
+       ip address 10.1.0.5 255.255.255.254
+       ip pim sparse-mode
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf 1 area 0
+       no shutdown
+      interface GigabitEthernet1/0/2
+       description access VLAN 100 (client port)
+       switchport mode access
+       switchport access vlan 100
+       spanning-tree portfast
+       no shutdown
+      interface GigabitEthernet1/0/3
+       description access VLAN 200 (client port)
+       switchport mode access
+       switchport access vlan 200
+       spanning-tree portfast
+       no shutdown
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n3
+  image_definition: null
+  label: leaf-2
+  node_definition: cat9000v-uadp
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 0
+  y: 0
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: GigabitEthernet0/0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: GigabitEthernet1/0/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: GigabitEthernet1/0/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: GigabitEthernet1/0/3
+    mac_address: null
+    type: physical
+    slot: 3
+  - id: i5
+    label: GigabitEthernet1/0/4
+    mac_address: null
+    type: physical
+    slot: 4
+  - id: i6
+    label: GigabitEthernet1/0/5
+    mac_address: null
+    type: physical
+    slot: 5
+  - id: i7
+    label: GigabitEthernet1/0/6
+    mac_address: null
+    type: physical
+    slot: 6
+  - id: i8
+    label: GigabitEthernet1/0/7
+    mac_address: null
+    type: physical
+    slot: 7
+  - id: i9
+    label: GigabitEthernet1/0/8
+    mac_address: null
+    type: physical
+    slot: 8
+- boot_disk_size: null
+  configuration:
+  - name: iosxe_config.txt
+    content: |
+      hostname leaf-3
+      no ip domain lookup
+      ip routing
+      system mtu 9100
+      ip multicast-routing
+      ip pim rp-address 10.0.0.1
+      interface Loopback0
+       ip address 10.0.0.13 255.255.255.255
+       ip pim sparse-mode
+       ip ospf 1 area 0
+      router ospf 1
+       router-id 10.0.0.13
+      spanning-tree mode rapid-pvst
+      vlan 100
+       name USERS-100
+      vlan 200
+       name USERS-200
+      interface GigabitEthernet1/0/1
+       description underlay to core
+       no switchport
+       ip address 10.1.0.7 255.255.255.254
+       ip pim sparse-mode
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf 1 area 0
+       no shutdown
+      interface GigabitEthernet1/0/2
+       description access VLAN 100 (client port)
+       switchport mode access
+       switchport access vlan 100
+       spanning-tree portfast
+       no shutdown
+      interface GigabitEthernet1/0/3
+       description access VLAN 200 (client port)
+       switchport mode access
+       switchport access vlan 200
+       spanning-tree portfast
+       no shutdown
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n4
+  image_definition: null
+  label: leaf-3
+  node_definition: cat9000v-uadp
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 450
+  y: 0
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: GigabitEthernet0/0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: GigabitEthernet1/0/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: GigabitEthernet1/0/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: GigabitEthernet1/0/3
+    mac_address: null
+    type: physical
+    slot: 3
+  - id: i5
+    label: GigabitEthernet1/0/4
+    mac_address: null
+    type: physical
+    slot: 4
+  - id: i6
+    label: GigabitEthernet1/0/5
+    mac_address: null
+    type: physical
+    slot: 5
+  - id: i7
+    label: GigabitEthernet1/0/6
+    mac_address: null
+    type: physical
+    slot: 6
+  - id: i8
+    label: GigabitEthernet1/0/7
+    mac_address: null
+    type: physical
+    slot: 7
+  - id: i9
+    label: GigabitEthernet1/0/8
+    mac_address: null
+    type: physical
+    slot: 8
+- boot_disk_size: null
+  configuration:
+  - name: user-data
+    content: |-
+      #cloud-config
+      hostname: ep-1
+      manage_etc_hosts: true
+      ssh_pwauth: true
+      users:
+        - name: cisco
+          gecos: lab user
+          plain_text_passwd: cisco
+          lock_passwd: false
+          shell: /bin/bash
+          sudo: ALL=(ALL) NOPASSWD:ALL
+          groups: sudo
+      runcmd:
+        - [ sh, -c, "IF=$(ls /sys/class/net | grep -v '^lo$' | head -n1); ip link set $IF up; ip addr replace 192.168.100.10/24 dev $IF; ip route replace default via 192.168.100.1 dev $IF" ]
+  - name: network-config
+    content: |-
+      version: 2
+      ethernets:
+        nic0:
+          match:
+            name: "e*"
+          dhcp4: false
+          addresses:
+            - 192.168.100.10/24
+          routes:
+            - to: 0.0.0.0/0
+              via: 192.168.100.1
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n5
+  image_definition: null
+  label: ep-1
+  node_definition: ubuntu
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: -450
+  y: 220
+  interfaces: &id001
+  - id: i0
+    label: ens2
+    mac_address: null
+    type: physical
+    slot: 0
+- boot_disk_size: null
+  configuration:
+  - name: user-data
+    content: |-
+      #cloud-config
+      hostname: ep-2
+      manage_etc_hosts: true
+      ssh_pwauth: true
+      users:
+        - name: cisco
+          gecos: lab user
+          plain_text_passwd: cisco
+          lock_passwd: false
+          shell: /bin/bash
+          sudo: ALL=(ALL) NOPASSWD:ALL
+          groups: sudo
+      runcmd:
+        - [ sh, -c, "IF=$(ls /sys/class/net | grep -v '^lo$' | head -n1); ip link set $IF up; ip addr replace 192.168.100.20/24 dev $IF; ip route replace default via 192.168.100.1 dev $IF" ]
+  - name: network-config
+    content: |-
+      version: 2
+      ethernets:
+        nic0:
+          match:
+            name: "e*"
+          dhcp4: false
+          addresses:
+            - 192.168.100.20/24
+          routes:
+            - to: 0.0.0.0/0
+              via: 192.168.100.1
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n6
+  image_definition: null
+  label: ep-2
+  node_definition: ubuntu
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: -90
+  y: 220
+  interfaces: *id001
+- boot_disk_size: null
+  configuration:
+  - name: user-data
+    content: |-
+      #cloud-config
+      hostname: ep-3
+      manage_etc_hosts: true
+      ssh_pwauth: true
+      users:
+        - name: cisco
+          gecos: lab user
+          plain_text_passwd: cisco
+          lock_passwd: false
+          shell: /bin/bash
+          sudo: ALL=(ALL) NOPASSWD:ALL
+          groups: sudo
+      runcmd:
+        - [ sh, -c, "IF=$(ls /sys/class/net | grep -v '^lo$' | head -n1); ip link set $IF up; ip addr replace 192.168.200.30/24 dev $IF; ip route replace default via 192.168.200.1 dev $IF" ]
+  - name: network-config
+    content: |-
+      version: 2
+      ethernets:
+        nic0:
+          match:
+            name: "e*"
+          dhcp4: false
+          addresses:
+            - 192.168.200.30/24
+          routes:
+            - to: 0.0.0.0/0
+              via: 192.168.200.1
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n7
+  image_definition: null
+  label: ep-3
+  node_definition: ubuntu
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 450
+  y: 220
+  interfaces: *id001
+- boot_disk_size: null
+  configuration:
+  - name: user-data
+    content: |-
+      #cloud-config
+      hostname: ep-4
+      manage_etc_hosts: true
+      ssh_pwauth: true
+      users:
+        - name: cisco
+          gecos: lab user
+          plain_text_passwd: cisco
+          lock_passwd: false
+          shell: /bin/bash
+          sudo: ALL=(ALL) NOPASSWD:ALL
+          groups: sudo
+      runcmd:
+        - [ sh, -c, "IF=$(ls /sys/class/net | grep -v '^lo$' | head -n1); ip link set $IF up; ip addr replace 192.168.200.40/24 dev $IF; ip route replace default via 192.168.200.1 dev $IF" ]
+  - name: network-config
+    content: |-
+      version: 2
+      ethernets:
+        nic0:
+          match:
+            name: "e*"
+          dhcp4: false
+          addresses:
+            - 192.168.200.40/24
+          routes:
+            - to: 0.0.0.0/0
+              via: 192.168.200.1
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n8
+  image_definition: null
+  label: ep-4
+  node_definition: ubuntu
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 90
+  y: 220
+  interfaces: *id001
+links:
+- id: l0
+  n1: n0
+  n2: n1
+  i1: i1
+  i2: i1
+  conditioning: {}
+  label: core-GigabitEthernet1<->ms-mr-GigabitEthernet1
+- id: l1
+  n1: n0
+  n2: n2
+  i1: i2
+  i2: i2
+  conditioning: {}
+  label: core-GigabitEthernet2<->leaf-1-GigabitEthernet1/0/1
+- id: l2
+  n1: n0
+  n2: n3
+  i1: i3
+  i2: i2
+  conditioning: {}
+  label: core-GigabitEthernet3<->leaf-2-GigabitEthernet1/0/1
+- id: l3
+  n1: n0
+  n2: n4
+  i1: i4
+  i2: i2
+  conditioning: {}
+  label: core-GigabitEthernet4<->leaf-3-GigabitEthernet1/0/1
+- id: l4
+  n1: n2
+  n2: n5
+  i1: i3
+  i2: i0
+  conditioning: {}
+  label: leaf-1-GigabitEthernet1/0/2<->ep-1-ens2
+- id: l5
+  n1: n3
+  n2: n6
+  i1: i3
+  i2: i0
+  conditioning: {}
+  label: leaf-2-GigabitEthernet1/0/2<->ep-2-ens2
+- id: l6
+  n1: n4
+  n2: n7
+  i1: i4
+  i2: i0
+  conditioning: {}
+  label: leaf-3-GigabitEthernet1/0/3<->ep-3-ens2
+- id: l7
+  n1: n3
+  n2: n8
+  i1: i4
+  i2: i0
+  conditioning: {}
+  label: leaf-2-GigabitEthernet1/0/3<->ep-4-ens2
+lab:
+  description: 'LISP + VXLAN fabric (SD-Access style, no EVPN): 3 Cat9000v leaves, CSR1000v core + MS/MR, 4 endpoints, anycast GW for both subnets on all leaves - underlay only preconfigured'
+  notes: ''
+  title: lisp-vxlan-fabric-underlay
+  node_staging:
+    enabled: false
+    start_remaining: true
+    abort_on_failure: false
+  version: 0.3.1

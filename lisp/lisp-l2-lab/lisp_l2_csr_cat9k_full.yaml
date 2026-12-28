@@ -1,0 +1,787 @@
+annotations:
+- border_color: '#00000000'
+  border_style: ''
+  color: '#0050B4FF'
+  rotation: 0
+  text_bold: true
+  text_content: Lo0 10.0.0.1/32  (PIM RP)
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -50
+  y1: -262
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#0050B4FF'
+  rotation: 0
+  text_bold: true
+  text_content: Lo0 10.0.0.2/32  (MS/MR)
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 255
+  y1: -262
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'core (CSR1000v)
+
+    Gi1 10.1.0.0/31 > ms-mr
+
+    Gi2 10.1.0.2/31 > xtr-1
+
+    Gi3 10.1.0.4/31 > xtr-2'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -380
+  y1: -265
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'Gi1
+
+    10.1.0.1/31'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 190
+  y1: -238
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'Gi1/0/1
+
+    10.1.0.3/31'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -420
+  y1: -85
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'Gi1/0/1
+
+    10.1.0.5/31'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 200
+  y1: -85
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#0050B4FF'
+  rotation: 0
+  text_bold: true
+  text_content: Lo0 10.0.0.11/32 (RLOC)
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -430
+  y1: -40
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#0050B4FF'
+  rotation: 0
+  text_bold: true
+  text_content: Lo0 10.0.0.12/32 (RLOC)
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 330
+  y1: -40
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'Gi1/0/2
+
+    access VLAN 100'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -430
+  y1: 60
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'Gi1/0/2
+
+    access VLAN 100'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 330
+  y1: 60
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'ens2
+
+    192.168.100.10/24'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -430
+  y1: 240
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'ens2
+
+    192.168.100.20/24'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 330
+  y1: 240
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#1B7A35FF'
+  rotation: 0
+  text_bold: true
+  text_content: 'L2 EXTENSION  192.168.100.0/24 = VLAN 100 = LISP instance-id 8100 (VXLAN VNI 8100)
+
+    Same subnet at both sites, no gateway: hosts talk at L2 across the routed core
+
+    BUM/ARP flooded via broadcast-underlay 239.1.1.1'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -200
+  y1: 330
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: true
+  text_content: 'core/ms-mr: CSR1000v   xTR: Cat9000v-UADP   Underlay: OSPF 1 area 0, PIM-SM RP 10.0.0.1   [FULL: underlay + LISP overlay preconfigured]'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -200
+  y1: 400
+  z_index: 1
+smart_annotations: []
+nodes:
+- boot_disk_size: null
+  configuration:
+  - name: iosxe_config.txt
+    content: |
+      hostname core
+      no ip domain lookup
+      ip multicast-routing distributed
+      ip pim rp-address 10.0.0.1
+      interface Loopback0
+       ip address 10.0.0.1 255.255.255.255
+       ip pim sparse-mode
+       ip ospf 1 area 0
+      router ospf 1
+       router-id 10.0.0.1
+      interface GigabitEthernet1
+       description to ms-mr Gi1
+       mtu 9000
+       ip address 10.1.0.0 255.255.255.254
+       ip pim sparse-mode
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf 1 area 0
+       no shutdown
+      interface GigabitEthernet2
+       description to xtr-1 Gi1/0/1
+       mtu 9000
+       ip address 10.1.0.2 255.255.255.254
+       ip pim sparse-mode
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf 1 area 0
+       no shutdown
+      interface GigabitEthernet3
+       description to xtr-2 Gi1/0/1
+       mtu 9000
+       ip address 10.1.0.4 255.255.255.254
+       ip pim sparse-mode
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf 1 area 0
+       no shutdown
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n0
+  image_definition: null
+  label: core
+  node_definition: csr1000v
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 0
+  y: -200
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: GigabitEthernet1
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: GigabitEthernet2
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: GigabitEthernet3
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: GigabitEthernet4
+    mac_address: null
+    type: physical
+    slot: 3
+- boot_disk_size: null
+  configuration:
+  - name: iosxe_config.txt
+    content: |
+      hostname ms-mr
+      no ip domain lookup
+      ip multicast-routing distributed
+      ip pim rp-address 10.0.0.1
+      interface Loopback0
+       ip address 10.0.0.2 255.255.255.255
+       ip pim sparse-mode
+       ip ospf 1 area 0
+      router ospf 1
+       router-id 10.0.0.2
+      interface GigabitEthernet1
+       description to core Gi1
+       mtu 9000
+       ip address 10.1.0.1 255.255.255.254
+       ip pim sparse-mode
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf 1 area 0
+       no shutdown
+      router lisp
+       site SITE-L2
+        authentication-key lisp-key
+        eid-record instance-id 8100 any-mac
+        exit-site
+       service ethernet
+        map-server
+        map-resolver
+        exit-service-ethernet
+       exit-router-lisp
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n1
+  image_definition: null
+  label: ms-mr
+  node_definition: csr1000v
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 300
+  y: -200
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: GigabitEthernet1
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: GigabitEthernet2
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: GigabitEthernet3
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: GigabitEthernet4
+    mac_address: null
+    type: physical
+    slot: 3
+- boot_disk_size: null
+  configuration:
+  - name: iosxe_config.txt
+    content: |
+      hostname xtr-1
+      no ip domain lookup
+      ip routing
+      system mtu 9100
+      ip multicast-routing
+      ip pim rp-address 10.0.0.1
+      interface Loopback0
+       ip address 10.0.0.11 255.255.255.255
+       ip pim sparse-mode
+       ip ospf 1 area 0
+      router ospf 1
+       router-id 10.0.0.11
+      spanning-tree mode rapid-pvst
+      vlan 100
+       name L2-EXTEND
+      interface GigabitEthernet1/0/1
+       description underlay to core
+       no switchport
+       ip address 10.1.0.3 255.255.255.254
+       ip pim sparse-mode
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf 1 area 0
+       no shutdown
+      interface GigabitEthernet1/0/2
+       description to endpoint-1 (VLAN 100, extended over LISP)
+       switchport mode access
+       switchport access vlan 100
+       spanning-tree portfast
+       no shutdown
+      router lisp
+       locator-table default
+       locator-set RLOC
+        IPv4-interface Loopback0 priority 10 weight 100
+        exit-locator-set
+       service ethernet
+        itr map-resolver 10.0.0.2
+        itr
+        etr map-server 10.0.0.2 key lisp-key
+        etr
+        exit-service-ethernet
+       instance-id 8100
+        service ethernet
+         eid-table vlan 100
+         broadcast-underlay 239.1.1.1
+         flood arp-nd
+         flood unknown-unicast
+         database-mapping mac locator-set RLOC
+         exit-service-ethernet
+        exit-instance-id
+       exit-router-lisp
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n2
+  image_definition: null
+  label: xtr-1
+  node_definition: cat9000v-uadp
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: -300
+  y: 0
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: GigabitEthernet0/0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: GigabitEthernet1/0/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: GigabitEthernet1/0/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: GigabitEthernet1/0/3
+    mac_address: null
+    type: physical
+    slot: 3
+  - id: i5
+    label: GigabitEthernet1/0/4
+    mac_address: null
+    type: physical
+    slot: 4
+  - id: i6
+    label: GigabitEthernet1/0/5
+    mac_address: null
+    type: physical
+    slot: 5
+  - id: i7
+    label: GigabitEthernet1/0/6
+    mac_address: null
+    type: physical
+    slot: 6
+  - id: i8
+    label: GigabitEthernet1/0/7
+    mac_address: null
+    type: physical
+    slot: 7
+  - id: i9
+    label: GigabitEthernet1/0/8
+    mac_address: null
+    type: physical
+    slot: 8
+- boot_disk_size: null
+  configuration:
+  - name: iosxe_config.txt
+    content: |
+      hostname xtr-2
+      no ip domain lookup
+      ip routing
+      system mtu 9100
+      ip multicast-routing
+      ip pim rp-address 10.0.0.1
+      interface Loopback0
+       ip address 10.0.0.12 255.255.255.255
+       ip pim sparse-mode
+       ip ospf 1 area 0
+      router ospf 1
+       router-id 10.0.0.12
+      spanning-tree mode rapid-pvst
+      vlan 100
+       name L2-EXTEND
+      interface GigabitEthernet1/0/1
+       description underlay to core
+       no switchport
+       ip address 10.1.0.5 255.255.255.254
+       ip pim sparse-mode
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf 1 area 0
+       no shutdown
+      interface GigabitEthernet1/0/2
+       description to endpoint-2 (VLAN 100, extended over LISP)
+       switchport mode access
+       switchport access vlan 100
+       spanning-tree portfast
+       no shutdown
+      router lisp
+       locator-table default
+       locator-set RLOC
+        IPv4-interface Loopback0 priority 10 weight 100
+        exit-locator-set
+       service ethernet
+        itr map-resolver 10.0.0.2
+        itr
+        etr map-server 10.0.0.2 key lisp-key
+        etr
+        exit-service-ethernet
+       instance-id 8100
+        service ethernet
+         eid-table vlan 100
+         broadcast-underlay 239.1.1.1
+         flood arp-nd
+         flood unknown-unicast
+         database-mapping mac locator-set RLOC
+         exit-service-ethernet
+        exit-instance-id
+       exit-router-lisp
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n3
+  image_definition: null
+  label: xtr-2
+  node_definition: cat9000v-uadp
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 300
+  y: 0
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: GigabitEthernet0/0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: GigabitEthernet1/0/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: GigabitEthernet1/0/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: GigabitEthernet1/0/3
+    mac_address: null
+    type: physical
+    slot: 3
+  - id: i5
+    label: GigabitEthernet1/0/4
+    mac_address: null
+    type: physical
+    slot: 4
+  - id: i6
+    label: GigabitEthernet1/0/5
+    mac_address: null
+    type: physical
+    slot: 5
+  - id: i7
+    label: GigabitEthernet1/0/6
+    mac_address: null
+    type: physical
+    slot: 6
+  - id: i8
+    label: GigabitEthernet1/0/7
+    mac_address: null
+    type: physical
+    slot: 7
+  - id: i9
+    label: GigabitEthernet1/0/8
+    mac_address: null
+    type: physical
+    slot: 8
+- boot_disk_size: null
+  configuration:
+  - name: user-data
+    content: |-
+      #cloud-config
+      hostname: endpoint-1
+      manage_etc_hosts: true
+      ssh_pwauth: true
+      users:
+        - name: cisco
+          gecos: lab user
+          plain_text_passwd: cisco
+          lock_passwd: false
+          shell: /bin/bash
+          sudo: ALL=(ALL) NOPASSWD:ALL
+          groups: sudo
+      runcmd:
+        - [ sh, -c, "IF=$(ls /sys/class/net | grep -v '^lo$' | head -n1); ip link set $IF up; ip addr replace 192.168.100.10/24 dev $IF" ]
+  - name: network-config
+    content: |-
+      version: 2
+      ethernets:
+        nic0:
+          match:
+            name: "e*"
+          dhcp4: false
+          addresses:
+            - 192.168.100.10/24
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n4
+  image_definition: null
+  label: endpoint-1
+  node_definition: ubuntu
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: -300
+  y: 200
+  interfaces: &id001
+  - id: i0
+    label: ens2
+    mac_address: null
+    type: physical
+    slot: 0
+- boot_disk_size: null
+  configuration:
+  - name: user-data
+    content: |-
+      #cloud-config
+      hostname: endpoint-2
+      manage_etc_hosts: true
+      ssh_pwauth: true
+      users:
+        - name: cisco
+          gecos: lab user
+          plain_text_passwd: cisco
+          lock_passwd: false
+          shell: /bin/bash
+          sudo: ALL=(ALL) NOPASSWD:ALL
+          groups: sudo
+      runcmd:
+        - [ sh, -c, "IF=$(ls /sys/class/net | grep -v '^lo$' | head -n1); ip link set $IF up; ip addr replace 192.168.100.20/24 dev $IF" ]
+  - name: network-config
+    content: |-
+      version: 2
+      ethernets:
+        nic0:
+          match:
+            name: "e*"
+          dhcp4: false
+          addresses:
+            - 192.168.100.20/24
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n5
+  image_definition: null
+  label: endpoint-2
+  node_definition: ubuntu
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 300
+  y: 200
+  interfaces: *id001
+links:
+- id: l0
+  n1: n0
+  n2: n1
+  i1: i1
+  i2: i1
+  conditioning: {}
+  label: core-GigabitEthernet1<->ms-mr-GigabitEthernet1
+- id: l1
+  n1: n0
+  n2: n2
+  i1: i2
+  i2: i2
+  conditioning: {}
+  label: core-GigabitEthernet2<->xtr-1-GigabitEthernet1/0/1
+- id: l2
+  n1: n0
+  n2: n3
+  i1: i3
+  i2: i2
+  conditioning: {}
+  label: core-GigabitEthernet3<->xtr-2-GigabitEthernet1/0/1
+- id: l3
+  n1: n2
+  n2: n4
+  i1: i3
+  i2: i0
+  conditioning: {}
+  label: xtr-1-GigabitEthernet1/0/2<->endpoint-1-ens2
+- id: l4
+  n1: n3
+  n2: n5
+  i1: i3
+  i2: i0
+  conditioning: {}
+  label: xtr-2-GigabitEthernet1/0/2<->endpoint-2-ens2
+lab:
+  description: LISP L2 extension (VLAN 100 over LISP iid 8100, VXLAN data plane) on CSR1000v + Cat9000v - underlay AND overlay preconfigured
+  notes: ''
+  title: lisp-l2-csr-cat9k-full
+  node_staging:
+    enabled: false
+    start_remaining: true
+    abort_on_failure: false
+  version: 0.3.1

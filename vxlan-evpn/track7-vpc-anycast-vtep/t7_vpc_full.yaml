@@ -1,0 +1,1532 @@
+annotations:
+- border_color: '#00000000'
+  border_style: ''
+  color: '#0050B4FF'
+  rotation: 0
+  text_bold: true
+  text_content: spine-1 Lo0 10.0.0.1 (RR)
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -330
+  y1: -390
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#0050B4FF'
+  rotation: 0
+  text_bold: true
+  text_content: spine-2 Lo0 10.0.0.2 (RR)
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 80
+  y1: -390
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#0050B4FF'
+  rotation: 0
+  text_bold: true
+  text_content: 'leaf-1 Lo0 .11 Lo1 10.0.1.11
+
+    + VIP 10.0.1.100 (secondary)'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -560
+  y1: -10
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#0050B4FF'
+  rotation: 0
+  text_bold: true
+  text_content: 'leaf-2 Lo0 .12 Lo1 10.0.1.12
+
+    + VIP 10.0.1.100 (secondary)'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -200
+  y1: -10
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#0050B4FF'
+  rotation: 0
+  text_bold: true
+  text_content: leaf-3 Lo0 10.0.0.13 Lo1 10.0.1.13
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 300
+  y1: -10
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'vPC domain 10: peer-link Po10 = E1/5-6, keepalive mgmt0 192.168.255.1 <-> .2 (vrf management)
+
+    backup underlay Vlan3900 10.2.0.0/31 over the peer-link'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -420
+  y1: -140
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'srv1 192.168.100.10 bond0 (LACP)
+
+    ens2 -> leaf-1 E1/3, ens3 -> leaf-2 E1/3 = vPC 20'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -360
+  y1: 240
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'h-orph 192.168.200.40
+
+    leaf-1 E1/4 (orphan)'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -680
+  y1: 240
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'h3 192.168.100.30
+
+    leaf-3 E1/3'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 220
+  y1: 240
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: false
+  text_content: 'h4 192.168.200.30
+
+    leaf-3 E1/4'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 440
+  y1: 240
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#1B7A35FF'
+  rotation: 0
+  text_bold: true
+  text_content: 'Underlay OSPF area 0 + iBGP EVPN AS 65000, spines = RR (as Track 2). VRF TENANT-A L3VNI 50001, VLAN100=10100, VLAN200=10200
+
+    vPC pair: shared VIP 10.0.1.100 for MACs, advertise-pip (type-5 with own PIP), advertise virtual-rmac'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -680
+  y1: 310
+  z_index: 1
+- border_color: '#00000000'
+  border_style: ''
+  color: '#000000FF'
+  rotation: 0
+  text_bold: true
+  text_content: '[FULL: vPC + anycast VTEP - reference]'
+  text_font: monospace
+  text_italic: false
+  text_size: 9
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -680
+  y1: 370
+  z_index: 1
+smart_annotations: []
+nodes:
+- boot_disk_size: null
+  configuration:
+  - name: nxos_config.txt
+    content: |
+      hostname spine-1
+      no ip domain-lookup
+      feature ospf
+      feature lldp
+      router ospf UNDERLAY
+        router-id 10.0.0.1
+      interface loopback0
+        description router-id / BGP
+        ip address 10.0.0.1/32
+        ip router ospf UNDERLAY area 0.0.0.0
+      interface Ethernet1/1
+        description to leaf-1 E1/1
+        no switchport
+        mtu 9216
+        ip address 10.1.1.0/31
+        ip ospf network point-to-point
+        ip router ospf UNDERLAY area 0.0.0.0
+        no shutdown
+      interface Ethernet1/2
+        description to leaf-2 E1/1
+        no switchport
+        mtu 9216
+        ip address 10.1.1.2/31
+        ip ospf network point-to-point
+        ip router ospf UNDERLAY area 0.0.0.0
+        no shutdown
+      interface Ethernet1/3
+        description to leaf-3 E1/1
+        no switchport
+        mtu 9216
+        ip address 10.1.1.4/31
+        ip ospf network point-to-point
+        ip router ospf UNDERLAY area 0.0.0.0
+        no shutdown
+      nv overlay evpn
+      feature bgp
+      router bgp 65000
+        router-id 10.0.0.1
+        log-neighbor-changes
+        address-family l2vpn evpn
+        neighbor 10.0.0.11
+          remote-as 65000
+          description leaf-1
+          update-source loopback0
+          address-family l2vpn evpn
+            send-community
+            send-community extended
+            route-reflector-client
+        neighbor 10.0.0.12
+          remote-as 65000
+          description leaf-2
+          update-source loopback0
+          address-family l2vpn evpn
+            send-community
+            send-community extended
+            route-reflector-client
+        neighbor 10.0.0.13
+          remote-as 65000
+          description leaf-3
+          update-source loopback0
+          address-family l2vpn evpn
+            send-community
+            send-community extended
+            route-reflector-client
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n0
+  image_definition: null
+  label: spine-1
+  node_definition: nxosv9000
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: -200
+  y: -320
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: mgmt0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: Ethernet1/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: Ethernet1/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: Ethernet1/3
+    mac_address: null
+    type: physical
+    slot: 3
+  - id: i5
+    label: Ethernet1/4
+    mac_address: null
+    type: physical
+    slot: 4
+  - id: i6
+    label: Ethernet1/5
+    mac_address: null
+    type: physical
+    slot: 5
+  - id: i7
+    label: Ethernet1/6
+    mac_address: null
+    type: physical
+    slot: 6
+  - id: i8
+    label: Ethernet1/7
+    mac_address: null
+    type: physical
+    slot: 7
+  - id: i9
+    label: Ethernet1/8
+    mac_address: null
+    type: physical
+    slot: 8
+- boot_disk_size: null
+  configuration:
+  - name: nxos_config.txt
+    content: |
+      hostname spine-2
+      no ip domain-lookup
+      feature ospf
+      feature lldp
+      router ospf UNDERLAY
+        router-id 10.0.0.2
+      interface loopback0
+        description router-id / BGP
+        ip address 10.0.0.2/32
+        ip router ospf UNDERLAY area 0.0.0.0
+      interface Ethernet1/1
+        description to leaf-1 E1/2
+        no switchport
+        mtu 9216
+        ip address 10.1.2.0/31
+        ip ospf network point-to-point
+        ip router ospf UNDERLAY area 0.0.0.0
+        no shutdown
+      interface Ethernet1/2
+        description to leaf-2 E1/2
+        no switchport
+        mtu 9216
+        ip address 10.1.2.2/31
+        ip ospf network point-to-point
+        ip router ospf UNDERLAY area 0.0.0.0
+        no shutdown
+      interface Ethernet1/3
+        description to leaf-3 E1/2
+        no switchport
+        mtu 9216
+        ip address 10.1.2.4/31
+        ip ospf network point-to-point
+        ip router ospf UNDERLAY area 0.0.0.0
+        no shutdown
+      nv overlay evpn
+      feature bgp
+      router bgp 65000
+        router-id 10.0.0.2
+        log-neighbor-changes
+        address-family l2vpn evpn
+        neighbor 10.0.0.11
+          remote-as 65000
+          description leaf-1
+          update-source loopback0
+          address-family l2vpn evpn
+            send-community
+            send-community extended
+            route-reflector-client
+        neighbor 10.0.0.12
+          remote-as 65000
+          description leaf-2
+          update-source loopback0
+          address-family l2vpn evpn
+            send-community
+            send-community extended
+            route-reflector-client
+        neighbor 10.0.0.13
+          remote-as 65000
+          description leaf-3
+          update-source loopback0
+          address-family l2vpn evpn
+            send-community
+            send-community extended
+            route-reflector-client
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n1
+  image_definition: null
+  label: spine-2
+  node_definition: nxosv9000
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 200
+  y: -320
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: mgmt0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: Ethernet1/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: Ethernet1/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: Ethernet1/3
+    mac_address: null
+    type: physical
+    slot: 3
+  - id: i5
+    label: Ethernet1/4
+    mac_address: null
+    type: physical
+    slot: 4
+  - id: i6
+    label: Ethernet1/5
+    mac_address: null
+    type: physical
+    slot: 5
+  - id: i7
+    label: Ethernet1/6
+    mac_address: null
+    type: physical
+    slot: 6
+  - id: i8
+    label: Ethernet1/7
+    mac_address: null
+    type: physical
+    slot: 7
+  - id: i9
+    label: Ethernet1/8
+    mac_address: null
+    type: physical
+    slot: 8
+- boot_disk_size: null
+  configuration:
+  - name: nxos_config.txt
+    content: |
+      hostname leaf-1
+      no ip domain-lookup
+      feature ospf
+      feature lldp
+      hardware access-list tcam region racl 512
+      hardware access-list tcam region arp-ether 256 double-wide
+      router ospf UNDERLAY
+        router-id 10.0.0.11
+      interface loopback0
+        description router-id / BGP
+        ip address 10.0.0.11/32
+        ip router ospf UNDERLAY area 0.0.0.0
+      interface loopback1
+        description VTEP source (NVE)
+        ip address 10.0.1.11/32
+        ip router ospf UNDERLAY area 0.0.0.0
+      interface Ethernet1/1
+        description to spine-1 E1/1
+        no switchport
+        mtu 9216
+        ip address 10.1.1.1/31
+        ip ospf network point-to-point
+        ip router ospf UNDERLAY area 0.0.0.0
+        no shutdown
+      interface Ethernet1/2
+        description to spine-2 E1/1
+        no switchport
+        mtu 9216
+        ip address 10.1.2.1/31
+        ip ospf network point-to-point
+        ip router ospf UNDERLAY area 0.0.0.0
+        no shutdown
+      vlan 100
+        name USERS-100
+      vlan 200
+        name USERS-200
+      interface mgmt0
+        description vPC peer-keepalive to leaf-2 mgmt0
+        vrf member management
+        ip address 192.168.255.1/24
+        no shutdown
+      interface Ethernet1/4
+        description h-orph VLAN 200 (orphan port: single-homed)
+        switchport
+        switchport mode access
+        switchport access vlan 200
+        spanning-tree port type edge
+        no shutdown
+      feature lacp
+      feature vpc
+      vpc domain 10
+        role priority 10
+        peer-keepalive destination 192.168.255.2 source 192.168.255.1 vrf management
+        delay restore 150
+        peer-gateway
+        ip arp synchronize
+      interface port-channel10
+        description vPC peer-link to leaf-2
+        switchport
+        switchport mode trunk
+        spanning-tree port type network
+        vpc peer-link
+      interface Ethernet1/5
+        description peer-link member to leaf-2 E1/5
+        switchport
+        switchport mode trunk
+        channel-group 10 mode active
+        no shutdown
+      interface Ethernet1/6
+        description peer-link member to leaf-2 E1/6
+        switchport
+        switchport mode trunk
+        channel-group 10 mode active
+        no shutdown
+      interface port-channel20
+        description vPC 20 to srv1 bond0
+        switchport
+        switchport mode access
+        switchport access vlan 100
+        spanning-tree port type edge
+        vpc 20
+      interface Ethernet1/3
+        description srv1 ens2 (vPC 20 member)
+        switchport
+        switchport mode access
+        switchport access vlan 100
+        channel-group 20 mode active
+        no shutdown
+      nv overlay evpn
+      feature bgp
+      feature interface-vlan
+      feature vn-segment-vlan-based
+      feature nv overlay
+      interface loopback1
+        ip address 10.0.1.100/32 secondary
+      vlan 3900
+        name VPC-INFRA-BACKUP
+      system nve infra-vlans 3900
+      interface Vlan3900
+        description backup underlay to leaf-2 over the peer-link
+        no shutdown
+        mtu 9216
+        no ip redirects
+        ip address 10.2.0.0/31
+        ip ospf network point-to-point
+        ip router ospf UNDERLAY area 0.0.0.0
+      feature fabric forwarding
+      fabric forwarding anycast-gateway-mac 0000.2222.3333
+      vlan 100
+        vn-segment 10100
+      vlan 200
+        vn-segment 10200
+      vlan 3001
+        name L3VNI-TENANT-A
+        vn-segment 50001
+      vrf context TENANT-A
+        vni 50001
+        rd auto
+        address-family ipv4 unicast
+          route-target both auto
+          route-target both auto evpn
+      interface Vlan3001
+        description L3VNI for VRF TENANT-A (no IP)
+        no shutdown
+        mtu 9216
+        vrf member TENANT-A
+        no ip redirects
+        ip forward
+      route-map RM-CONNECTED permit 10
+        match tag 12345
+      interface Vlan100
+        description anycast gateway VLAN 100
+        no shutdown
+        vrf member TENANT-A
+        no ip redirects
+        ip address 192.168.100.1/24 tag 12345
+        fabric forwarding mode anycast-gateway
+      interface Vlan200
+        description anycast gateway VLAN 200
+        no shutdown
+        vrf member TENANT-A
+        no ip redirects
+        ip address 192.168.200.1/24 tag 12345
+        fabric forwarding mode anycast-gateway
+      interface nve1
+        description VTEP (vPC pair: anycast VIP 10.0.1.100)
+        no shutdown
+        host-reachability protocol bgp
+        advertise virtual-rmac
+        source-interface loopback1
+        member vni 10100
+          suppress-arp
+          ingress-replication protocol bgp
+        member vni 10200
+          suppress-arp
+          ingress-replication protocol bgp
+        member vni 50001 associate-vrf
+      router bgp 65000
+        router-id 10.0.0.11
+        log-neighbor-changes
+        address-family l2vpn evpn
+          advertise-pip
+        neighbor 10.0.0.1
+          remote-as 65000
+          description spine-1 (route reflector)
+          update-source loopback0
+          address-family l2vpn evpn
+            send-community
+            send-community extended
+        neighbor 10.0.0.2
+          remote-as 65000
+          description spine-2 (route reflector)
+          update-source loopback0
+          address-family l2vpn evpn
+            send-community
+            send-community extended
+        vrf TENANT-A
+          address-family ipv4 unicast
+            redistribute direct route-map RM-CONNECTED
+      evpn
+        vni 10100 l2
+          rd auto
+          route-target import auto
+          route-target export auto
+        vni 10200 l2
+          rd auto
+          route-target import auto
+          route-target export auto
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n2
+  image_definition: null
+  label: leaf-1
+  node_definition: nxosv9000
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: -420
+  y: -60
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: mgmt0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: Ethernet1/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: Ethernet1/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: Ethernet1/3
+    mac_address: null
+    type: physical
+    slot: 3
+  - id: i5
+    label: Ethernet1/4
+    mac_address: null
+    type: physical
+    slot: 4
+  - id: i6
+    label: Ethernet1/5
+    mac_address: null
+    type: physical
+    slot: 5
+  - id: i7
+    label: Ethernet1/6
+    mac_address: null
+    type: physical
+    slot: 6
+  - id: i8
+    label: Ethernet1/7
+    mac_address: null
+    type: physical
+    slot: 7
+  - id: i9
+    label: Ethernet1/8
+    mac_address: null
+    type: physical
+    slot: 8
+- boot_disk_size: null
+  configuration:
+  - name: nxos_config.txt
+    content: |
+      hostname leaf-2
+      no ip domain-lookup
+      feature ospf
+      feature lldp
+      hardware access-list tcam region racl 512
+      hardware access-list tcam region arp-ether 256 double-wide
+      router ospf UNDERLAY
+        router-id 10.0.0.12
+      interface loopback0
+        description router-id / BGP
+        ip address 10.0.0.12/32
+        ip router ospf UNDERLAY area 0.0.0.0
+      interface loopback1
+        description VTEP source (NVE)
+        ip address 10.0.1.12/32
+        ip router ospf UNDERLAY area 0.0.0.0
+      interface Ethernet1/1
+        description to spine-1 E1/2
+        no switchport
+        mtu 9216
+        ip address 10.1.1.3/31
+        ip ospf network point-to-point
+        ip router ospf UNDERLAY area 0.0.0.0
+        no shutdown
+      interface Ethernet1/2
+        description to spine-2 E1/2
+        no switchport
+        mtu 9216
+        ip address 10.1.2.3/31
+        ip ospf network point-to-point
+        ip router ospf UNDERLAY area 0.0.0.0
+        no shutdown
+      vlan 100
+        name USERS-100
+      vlan 200
+        name USERS-200
+      interface mgmt0
+        description vPC peer-keepalive to leaf-1 mgmt0
+        vrf member management
+        ip address 192.168.255.2/24
+        no shutdown
+      feature lacp
+      feature vpc
+      vpc domain 10
+        role priority 20
+        peer-keepalive destination 192.168.255.1 source 192.168.255.2 vrf management
+        delay restore 150
+        peer-gateway
+        ip arp synchronize
+      interface port-channel10
+        description vPC peer-link to leaf-1
+        switchport
+        switchport mode trunk
+        spanning-tree port type network
+        vpc peer-link
+      interface Ethernet1/5
+        description peer-link member to leaf-1 E1/5
+        switchport
+        switchport mode trunk
+        channel-group 10 mode active
+        no shutdown
+      interface Ethernet1/6
+        description peer-link member to leaf-1 E1/6
+        switchport
+        switchport mode trunk
+        channel-group 10 mode active
+        no shutdown
+      interface port-channel20
+        description vPC 20 to srv1 bond0
+        switchport
+        switchport mode access
+        switchport access vlan 100
+        spanning-tree port type edge
+        vpc 20
+      interface Ethernet1/3
+        description srv1 ens3 (vPC 20 member)
+        switchport
+        switchport mode access
+        switchport access vlan 100
+        channel-group 20 mode active
+        no shutdown
+      nv overlay evpn
+      feature bgp
+      feature interface-vlan
+      feature vn-segment-vlan-based
+      feature nv overlay
+      interface loopback1
+        ip address 10.0.1.100/32 secondary
+      vlan 3900
+        name VPC-INFRA-BACKUP
+      system nve infra-vlans 3900
+      interface Vlan3900
+        description backup underlay to leaf-1 over the peer-link
+        no shutdown
+        mtu 9216
+        no ip redirects
+        ip address 10.2.0.1/31
+        ip ospf network point-to-point
+        ip router ospf UNDERLAY area 0.0.0.0
+      feature fabric forwarding
+      fabric forwarding anycast-gateway-mac 0000.2222.3333
+      vlan 100
+        vn-segment 10100
+      vlan 200
+        vn-segment 10200
+      vlan 3001
+        name L3VNI-TENANT-A
+        vn-segment 50001
+      vrf context TENANT-A
+        vni 50001
+        rd auto
+        address-family ipv4 unicast
+          route-target both auto
+          route-target both auto evpn
+      interface Vlan3001
+        description L3VNI for VRF TENANT-A (no IP)
+        no shutdown
+        mtu 9216
+        vrf member TENANT-A
+        no ip redirects
+        ip forward
+      route-map RM-CONNECTED permit 10
+        match tag 12345
+      interface Vlan100
+        description anycast gateway VLAN 100
+        no shutdown
+        vrf member TENANT-A
+        no ip redirects
+        ip address 192.168.100.1/24 tag 12345
+        fabric forwarding mode anycast-gateway
+      interface Vlan200
+        description anycast gateway VLAN 200
+        no shutdown
+        vrf member TENANT-A
+        no ip redirects
+        ip address 192.168.200.1/24 tag 12345
+        fabric forwarding mode anycast-gateway
+      interface nve1
+        description VTEP (vPC pair: anycast VIP 10.0.1.100)
+        no shutdown
+        host-reachability protocol bgp
+        advertise virtual-rmac
+        source-interface loopback1
+        member vni 10100
+          suppress-arp
+          ingress-replication protocol bgp
+        member vni 10200
+          suppress-arp
+          ingress-replication protocol bgp
+        member vni 50001 associate-vrf
+      router bgp 65000
+        router-id 10.0.0.12
+        log-neighbor-changes
+        address-family l2vpn evpn
+          advertise-pip
+        neighbor 10.0.0.1
+          remote-as 65000
+          description spine-1 (route reflector)
+          update-source loopback0
+          address-family l2vpn evpn
+            send-community
+            send-community extended
+        neighbor 10.0.0.2
+          remote-as 65000
+          description spine-2 (route reflector)
+          update-source loopback0
+          address-family l2vpn evpn
+            send-community
+            send-community extended
+        vrf TENANT-A
+          address-family ipv4 unicast
+            redistribute direct route-map RM-CONNECTED
+      evpn
+        vni 10100 l2
+          rd auto
+          route-target import auto
+          route-target export auto
+        vni 10200 l2
+          rd auto
+          route-target import auto
+          route-target export auto
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n3
+  image_definition: null
+  label: leaf-2
+  node_definition: nxosv9000
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: -120
+  y: -60
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: mgmt0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: Ethernet1/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: Ethernet1/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: Ethernet1/3
+    mac_address: null
+    type: physical
+    slot: 3
+  - id: i5
+    label: Ethernet1/4
+    mac_address: null
+    type: physical
+    slot: 4
+  - id: i6
+    label: Ethernet1/5
+    mac_address: null
+    type: physical
+    slot: 5
+  - id: i7
+    label: Ethernet1/6
+    mac_address: null
+    type: physical
+    slot: 6
+  - id: i8
+    label: Ethernet1/7
+    mac_address: null
+    type: physical
+    slot: 7
+  - id: i9
+    label: Ethernet1/8
+    mac_address: null
+    type: physical
+    slot: 8
+- boot_disk_size: null
+  configuration:
+  - name: nxos_config.txt
+    content: |
+      hostname leaf-3
+      no ip domain-lookup
+      feature ospf
+      feature lldp
+      hardware access-list tcam region racl 512
+      hardware access-list tcam region arp-ether 256 double-wide
+      router ospf UNDERLAY
+        router-id 10.0.0.13
+      interface loopback0
+        description router-id / BGP
+        ip address 10.0.0.13/32
+        ip router ospf UNDERLAY area 0.0.0.0
+      interface loopback1
+        description VTEP source (NVE)
+        ip address 10.0.1.13/32
+        ip router ospf UNDERLAY area 0.0.0.0
+      interface Ethernet1/1
+        description to spine-1 E1/3
+        no switchport
+        mtu 9216
+        ip address 10.1.1.5/31
+        ip ospf network point-to-point
+        ip router ospf UNDERLAY area 0.0.0.0
+        no shutdown
+      interface Ethernet1/2
+        description to spine-2 E1/3
+        no switchport
+        mtu 9216
+        ip address 10.1.2.5/31
+        ip ospf network point-to-point
+        ip router ospf UNDERLAY area 0.0.0.0
+        no shutdown
+      vlan 100
+        name USERS-100
+      vlan 200
+        name USERS-200
+      interface Ethernet1/3
+        description h3 VLAN 100
+        switchport
+        switchport mode access
+        switchport access vlan 100
+        spanning-tree port type edge
+        no shutdown
+      interface Ethernet1/4
+        description h4 VLAN 200
+        switchport
+        switchport mode access
+        switchport access vlan 200
+        spanning-tree port type edge
+        no shutdown
+      nv overlay evpn
+      feature bgp
+      feature interface-vlan
+      feature vn-segment-vlan-based
+      feature nv overlay
+      feature fabric forwarding
+      fabric forwarding anycast-gateway-mac 0000.2222.3333
+      vlan 100
+        vn-segment 10100
+      vlan 200
+        vn-segment 10200
+      vlan 3001
+        name L3VNI-TENANT-A
+        vn-segment 50001
+      vrf context TENANT-A
+        vni 50001
+        rd auto
+        address-family ipv4 unicast
+          route-target both auto
+          route-target both auto evpn
+      interface Vlan3001
+        description L3VNI for VRF TENANT-A (no IP)
+        no shutdown
+        mtu 9216
+        vrf member TENANT-A
+        no ip redirects
+        ip forward
+      route-map RM-CONNECTED permit 10
+        match tag 12345
+      interface Vlan100
+        description anycast gateway VLAN 100
+        no shutdown
+        vrf member TENANT-A
+        no ip redirects
+        ip address 192.168.100.1/24 tag 12345
+        fabric forwarding mode anycast-gateway
+      interface Vlan200
+        description anycast gateway VLAN 200
+        no shutdown
+        vrf member TENANT-A
+        no ip redirects
+        ip address 192.168.200.1/24 tag 12345
+        fabric forwarding mode anycast-gateway
+      interface nve1
+        description VTEP
+        no shutdown
+        host-reachability protocol bgp
+        source-interface loopback1
+        member vni 10100
+          suppress-arp
+          ingress-replication protocol bgp
+        member vni 10200
+          suppress-arp
+          ingress-replication protocol bgp
+        member vni 50001 associate-vrf
+      router bgp 65000
+        router-id 10.0.0.13
+        log-neighbor-changes
+        address-family l2vpn evpn
+        neighbor 10.0.0.1
+          remote-as 65000
+          description spine-1 (route reflector)
+          update-source loopback0
+          address-family l2vpn evpn
+            send-community
+            send-community extended
+        neighbor 10.0.0.2
+          remote-as 65000
+          description spine-2 (route reflector)
+          update-source loopback0
+          address-family l2vpn evpn
+            send-community
+            send-community extended
+        vrf TENANT-A
+          address-family ipv4 unicast
+            redistribute direct route-map RM-CONNECTED
+      evpn
+        vni 10100 l2
+          rd auto
+          route-target import auto
+          route-target export auto
+        vni 10200 l2
+          rd auto
+          route-target import auto
+          route-target export auto
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n4
+  image_definition: null
+  label: leaf-3
+  node_definition: nxosv9000
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 380
+  y: -60
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: mgmt0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: Ethernet1/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: Ethernet1/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: Ethernet1/3
+    mac_address: null
+    type: physical
+    slot: 3
+  - id: i5
+    label: Ethernet1/4
+    mac_address: null
+    type: physical
+    slot: 4
+  - id: i6
+    label: Ethernet1/5
+    mac_address: null
+    type: physical
+    slot: 5
+  - id: i7
+    label: Ethernet1/6
+    mac_address: null
+    type: physical
+    slot: 6
+  - id: i8
+    label: Ethernet1/7
+    mac_address: null
+    type: physical
+    slot: 7
+  - id: i9
+    label: Ethernet1/8
+    mac_address: null
+    type: physical
+    slot: 8
+- boot_disk_size: null
+  configuration:
+  - name: user-data
+    content: |-
+      #cloud-config
+      hostname: srv1
+      manage_etc_hosts: true
+      ssh_pwauth: true
+      users:
+        - name: cisco
+          gecos: lab user
+          plain_text_passwd: cisco
+          lock_passwd: false
+          shell: /bin/bash
+          sudo: ALL=(ALL) NOPASSWD:ALL
+          groups: sudo
+      runcmd:
+        - [ sh, -c, "ip link show bond0 >/dev/null 2>&1 || { modprobe bonding; ip link add bond0 type bond mode 802.3ad lacp_rate fast miimon 100 xmit_hash_policy layer3+4; for i in $(ls /sys/class/net | grep '^e'); do ip link set $i down; ip link set $i master bond0; done; ip link set bond0 up; ip addr replace 192.168.100.10/24 dev bond0; ip route replace default via 192.168.100.1; }" ]
+  - name: network-config
+    content: |-
+      version: 2
+      ethernets:
+        nics:
+          match:
+            name: "e*"
+          dhcp4: false
+      bonds:
+        bond0:
+          interfaces: [nics]
+          addresses:
+            - 192.168.100.10/24
+          routes:
+            - to: 0.0.0.0/0
+              via: 192.168.100.1
+          parameters:
+            mode: 802.3ad
+            lacp-rate: fast
+            mii-monitor-interval: 100
+            transmit-hash-policy: layer3+4
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n5
+  image_definition: null
+  label: srv1
+  node_definition: ubuntu
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: -270
+  y: 180
+  interfaces:
+  - id: i0
+    label: ens2
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i1
+    label: ens3
+    mac_address: null
+    type: physical
+    slot: 1
+- boot_disk_size: null
+  configuration:
+  - name: user-data
+    content: |-
+      #cloud-config
+      hostname: h-orph
+      manage_etc_hosts: true
+      ssh_pwauth: true
+      users:
+        - name: cisco
+          gecos: lab user
+          plain_text_passwd: cisco
+          lock_passwd: false
+          shell: /bin/bash
+          sudo: ALL=(ALL) NOPASSWD:ALL
+          groups: sudo
+      runcmd:
+        - [ sh, -c, "IF=$(ls /sys/class/net | grep -v '^lo$' | head -n1); ip link set $IF up; ip addr replace 192.168.200.40/24 dev $IF; ip route replace default via 192.168.200.1 dev $IF" ]
+  - name: network-config
+    content: |-
+      version: 2
+      ethernets:
+        nic0:
+          match:
+            name: "e*"
+          dhcp4: false
+          addresses:
+            - 192.168.200.40/24
+          routes:
+            - to: 0.0.0.0/0
+              via: 192.168.200.1
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n6
+  image_definition: null
+  label: h-orph
+  node_definition: ubuntu
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: -560
+  y: 180
+  interfaces:
+  - id: i0
+    label: ens2
+    mac_address: null
+    type: physical
+    slot: 0
+- boot_disk_size: null
+  configuration:
+  - name: user-data
+    content: |-
+      #cloud-config
+      hostname: h3
+      manage_etc_hosts: true
+      ssh_pwauth: true
+      users:
+        - name: cisco
+          gecos: lab user
+          plain_text_passwd: cisco
+          lock_passwd: false
+          shell: /bin/bash
+          sudo: ALL=(ALL) NOPASSWD:ALL
+          groups: sudo
+      runcmd:
+        - [ sh, -c, "IF=$(ls /sys/class/net | grep -v '^lo$' | head -n1); ip link set $IF up; ip addr replace 192.168.100.30/24 dev $IF; ip route replace default via 192.168.100.1 dev $IF" ]
+  - name: network-config
+    content: |-
+      version: 2
+      ethernets:
+        nic0:
+          match:
+            name: "e*"
+          dhcp4: false
+          addresses:
+            - 192.168.100.30/24
+          routes:
+            - to: 0.0.0.0/0
+              via: 192.168.100.1
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n7
+  image_definition: null
+  label: h3
+  node_definition: ubuntu
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 270
+  y: 180
+  interfaces:
+  - id: i0
+    label: ens2
+    mac_address: null
+    type: physical
+    slot: 0
+- boot_disk_size: null
+  configuration:
+  - name: user-data
+    content: |-
+      #cloud-config
+      hostname: h4
+      manage_etc_hosts: true
+      ssh_pwauth: true
+      users:
+        - name: cisco
+          gecos: lab user
+          plain_text_passwd: cisco
+          lock_passwd: false
+          shell: /bin/bash
+          sudo: ALL=(ALL) NOPASSWD:ALL
+          groups: sudo
+      runcmd:
+        - [ sh, -c, "IF=$(ls /sys/class/net | grep -v '^lo$' | head -n1); ip link set $IF up; ip addr replace 192.168.200.30/24 dev $IF; ip route replace default via 192.168.200.1 dev $IF" ]
+  - name: network-config
+    content: |-
+      version: 2
+      ethernets:
+        nic0:
+          match:
+            name: "e*"
+          dhcp4: false
+          addresses:
+            - 192.168.200.30/24
+          routes:
+            - to: 0.0.0.0/0
+              via: 192.168.200.1
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n8
+  image_definition: null
+  label: h4
+  node_definition: ubuntu
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 490
+  y: 180
+  interfaces:
+  - id: i0
+    label: ens2
+    mac_address: null
+    type: physical
+    slot: 0
+links:
+- id: l0
+  n1: n0
+  n2: n2
+  i1: i2
+  i2: i2
+  conditioning: {}
+  label: spine-1-Ethernet1/1<->leaf-1-Ethernet1/1
+- id: l1
+  n1: n0
+  n2: n3
+  i1: i3
+  i2: i2
+  conditioning: {}
+  label: spine-1-Ethernet1/2<->leaf-2-Ethernet1/1
+- id: l2
+  n1: n0
+  n2: n4
+  i1: i4
+  i2: i2
+  conditioning: {}
+  label: spine-1-Ethernet1/3<->leaf-3-Ethernet1/1
+- id: l3
+  n1: n1
+  n2: n2
+  i1: i2
+  i2: i3
+  conditioning: {}
+  label: spine-2-Ethernet1/1<->leaf-1-Ethernet1/2
+- id: l4
+  n1: n1
+  n2: n3
+  i1: i3
+  i2: i3
+  conditioning: {}
+  label: spine-2-Ethernet1/2<->leaf-2-Ethernet1/2
+- id: l5
+  n1: n1
+  n2: n4
+  i1: i4
+  i2: i3
+  conditioning: {}
+  label: spine-2-Ethernet1/3<->leaf-3-Ethernet1/2
+- id: l6
+  n1: n2
+  n2: n3
+  i1: i6
+  i2: i6
+  conditioning: {}
+  label: leaf-1-Ethernet1/5<->leaf-2-Ethernet1/5
+- id: l7
+  n1: n2
+  n2: n3
+  i1: i7
+  i2: i7
+  conditioning: {}
+  label: leaf-1-Ethernet1/6<->leaf-2-Ethernet1/6
+- id: l8
+  n1: n2
+  n2: n3
+  i1: i1
+  i2: i1
+  conditioning: {}
+  label: leaf-1-mgmt0<->leaf-2-mgmt0
+- id: l9
+  n1: n2
+  n2: n5
+  i1: i4
+  i2: i0
+  conditioning: {}
+  label: leaf-1-Ethernet1/3<->srv1-ens2
+- id: l10
+  n1: n3
+  n2: n5
+  i1: i4
+  i2: i1
+  conditioning: {}
+  label: leaf-2-Ethernet1/3<->srv1-ens3
+- id: l11
+  n1: n2
+  n2: n6
+  i1: i5
+  i2: i0
+  conditioning: {}
+  label: leaf-1-Ethernet1/4<->h-orph-ens2
+- id: l12
+  n1: n4
+  n2: n7
+  i1: i4
+  i2: i0
+  conditioning: {}
+  label: leaf-3-Ethernet1/3<->h3-ens2
+- id: l13
+  n1: n4
+  n2: n8
+  i1: i5
+  i2: i0
+  conditioning: {}
+  label: leaf-3-Ethernet1/4<->h4-ens2
+lab:
+  description: 'Track 7: vPC + anycast VTEP - everything preconfigured (reference)'
+  notes: ''
+  title: t7-vpc-anycast-vtep-full
+  node_staging:
+    enabled: false
+    start_remaining: true
+    abort_on_failure: false
+  version: 0.3.1
